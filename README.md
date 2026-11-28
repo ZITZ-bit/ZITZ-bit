@@ -4,7 +4,7 @@
 🛠️ I really enjoy building projects from scratch and watching them grow.  
 📚 Currently diving deeper into Python.
 
-🌐 **My Portfolio:** [andrew-portafolio.vercel.app](https://andrew-portafolio.vercel.app)
+🌐 **Portfolio:** [![Portfolio](https://img.shields.io/badge/Visit%20my%20Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white)](https://andrew-portafolio.vercel.app)
 
 ---
 

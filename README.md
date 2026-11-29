@@ -1,16 +1,17 @@
-### 🧉 Helloo! I'm Andrew Carrero
+# 🧉 ¡Holaaa! Soy Andrew Carrero
 
-✨ Passionate about web development, app development, and data science.  
-🛠️ I really enjoy building projects from scratch and watching them grow.  
-📚 Currently diving deeper into Python.
+✨ Apasionado por el desarrollo web, la creación de aplicaciones y la exploración de nuevas tecnologías.
+💻 Disfruto construir proyectos desde cero, resolver problemas y convertir ideas en aplicaciones funcionales.
+🌱 Actualmente sigo ampliando mis conocimientos en desarrollo de software, explorando nuevas herramientas y tecnologías.
+
 
 [![Portfolio](https://img.shields.io/badge/PORTFOLIO-ANDREW--PORTAFOLIO.VERCEL.APP-009E60?style=for-the-badge&labelColor=555555&logo=googlechrome&logoColor=white)](https://andrew-portafolio.vercel.app)
 
 ---
 
-### ⚙️ Languages & Technologies I work with
+### ⚙️ Tecnologías y herramientas con las que trabajo
 
-**🧠 Languages**
+**Lenguajes**
 
 ![HTML](https://img.shields.io/badge/HTML-E34F26?style=for-the-badge&logo=html5&logoColor=white)   ![CSS](https://img.shields.io/badge/CSS-1572B6?style=for-the-badge&logo=css3&logoColor=white)
 
@@ -26,17 +27,17 @@
 
 ![Django](https://img.shields.io/badge/Django-092E20?style=for-the-badge&logo=django&logoColor=white)
 
-**📚 Libraries**
+**📚 Librerias**
 
 ![React](https://img.shields.io/badge/React-61DAFB?style=for-the-badge&logo=react&logoColor=black)   ![TailwindCSS](https://img.shields.io/badge/TailwindCSS-38B2AC?style=for-the-badge&logo=tailwind-css&logoColor=white)
 
-**🔧 Tools & Technologies**
+**🔧 DevOps y Herramientas**
 
 ![Git](https://img.shields.io/badge/Git-F05033?style=for-the-badge&logo=git&logoColor=white)   ![Shell Script](https://img.shields.io/badge/Shell_Script-121011?style=for-the-badge&logo=gnu-bash&logoColor=white)
 
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)   ![Turborepo](https://img.shields.io/badge/Turborepo-EF4444?style=for-the-badge&logo=turborepo&logoColor=white)
 
-**🗄️ Databases**
+**🗄️ Bases De Datos**
 
 ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)   ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
 
@@ -48,4 +49,4 @@
 
 ---
 
-Thanks for checking out my profile ;p
+Gracias por ver mi perfil ;p

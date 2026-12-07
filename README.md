@@ -9,7 +9,7 @@
 
 ---
 
-### ⚙️ Tecnologías y herramientas con las que trabajo
+### ⚙️ Tecnologías y herramientas con las que he trabajado
 
 **Lenguajes**
 
